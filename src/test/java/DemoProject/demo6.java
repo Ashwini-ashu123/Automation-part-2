@@ -23,23 +23,23 @@ public class demo6 {
 		WebDriverManager.chromedriver().setup();
 		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
-//		driver.navigate().to("https://www.globalsqa.com/demo-site/select-dropdown-menu/?utm_source");
-//		
-//        WebElement SelectTag = driver.findElement(By.tagName("Select"));
-//        SelectTag.click();
-//        Select sel = new Select(SelectTag);
-//        sel.selectByValue("IND");
-//        System.out.println("dza is selected");
-//      
+		driver.navigate().to("https://www.globalsqa.com/demo-site/select-dropdown-menu/?utm_source");
+
+        WebElement SelectTag = driver.findElement(By.tagName("Select"));
+        SelectTag.click();
+        Select sel = new Select(SelectTag);
+        sel.selectByValue("IND");
+        System.out.println("dza is selected");
+      
         JavascriptExecutor js = (JavascriptExecutor) driver;
-//        js.executeScript("arguments[0].value='IND'; arguments[0].dispatchEvent(new Event('change'));", SelectTag);
-//        js.executeScript("arguments[0].value='MEX'; arguments[0].dispatchEvent(new Event('change'));",SelectTag);
-//        System.out.println("scrolled");
+        js.executeScript("arguments[0].value='IND'; arguments[0].dispatchEvent(new Event('change'));", SelectTag);
+        js.executeScript("arguments[0].value='MEX'; arguments[0].dispatchEvent(new Event('change'));",SelectTag);
+        System.out.println("scrolled");
         
-//        driver.switchTo().newWindow(WindowType.TAB);
-//        driver.get("https://www.w3schools.com/");
-//        WebElement vul = driver.findElement(By.xpath("//h2[contains(text(),'Vue')]"));
-//        js.executeScript("arguments[0].scrollIntoView();",vul);
+        driver.switchTo().newWindow(WindowType.TAB);
+        driver.get("https://www.w3schools.com/");
+        WebElement vul = driver.findElement(By.xpath("//h2[contains(text(),'Vue')]"));
+        js.executeScript("arguments[0].scrollIntoView();",vul);
         
         driver.switchTo().newWindow(WindowType.TAB);
         
